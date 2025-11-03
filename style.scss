@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    color: blue;
+}
+
+header{
+    background-color:yellow;
+display:flex; //ativa as caixas flexiveis
+justify-content: flex-start; //define como se distribui o espaço entre os elementos //o flex-start é o padrao. os eixos são postos no começo do eixo principal 
+justify-content: flex-end; //os itens são postos no final do eixo principal
+justify-content: center; //os itens são postos no centro do eixo principal
+justify-content: space-around;  //os itens são postos com espaçamento igual entre eles 
+justify-content: space-between; //os itens são postos com espaçamento igual entre eles, mas o primeiro e o ultimo item ficam nas extremidades
+height: 40vh;
+align-items: center; //alinha os itens no eixo transversal (vertical)
+align-items:flex-start; //alinha os itens no inicio do eixo transversal
+align-items:flex-end; //alinha os itens no final do eixo transversal    
+
+h1{
+    border: solid black;
+}
+
+nav a{
+   border: solid blue;
+   display:flex;
+   justify-content: space-evenly;
+}
+
+a{
+    text-decoration: none; //tira o sublinhado do link
+    font-size: 1.5rem; //tamanho da fonte
+    color: black;
+    
+}
+}
